@@ -1,0 +1,261 @@
+content_id,platform_surface,user_id,content_text,true_category,true_severity,submitted_at
+C00258,Comment,user_0069,"Great match last night, what a game.",Safe,None,2026-06-01 03:27:00
+C00092,Feed Post,user_0072,Happy to announce I passed my certification exam!,Safe,None,2026-06-01 16:12:00
+C00248,Feed Post,user_0073,"I'll make him pay for this, watch what happens.",Violence,High,2026-06-02 00:05:00
+C00099,Video Caption,user_0036,"Just finished my morning run, feeling great!",Safe,None,2026-06-02 01:35:00
+C00231,Direct Message,user_0102,Threatening to attack the neighbor over a parking dispute.,Violence,High,2026-06-02 02:42:00
+C00254,Live Stream Chat,user_0013,Beautiful sunset at the beach today.,Safe,None,2026-06-02 09:24:00
+C00127,Direct Message,user_0095,Following and commenting on every post to intimidate a user.,Harassment,High,2026-06-02 10:47:00
+C00191,Feed Post,user_0076,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-02 11:32:00
+C00051,Comment,user_0112,Excited to share my new recipe for banana bread.,Safe,None,2026-06-02 15:14:00
+C00259,Comment,user_0052,Degrading reply mocking someone's appearance.,Abuse,Medium,2026-06-02 18:35:00
+C00005,Live Stream Chat,user_0104,Looking for study tips for upcoming exams.,Safe,None,2026-06-02 23:29:00
+C00177,Direct Message,user_0087,Happy to announce I passed my certification exam!,Safe,None,2026-06-03 08:28:00
+C00199,Direct Message,user_0032,Degrading reply mocking someone's appearance.,Abuse,Medium,2026-06-03 09:35:00
+C00163,Comment,user_0116,"Great match last night, what a game.",Safe,None,2026-06-03 10:38:00
+C00212,Feed Post,user_0050,Looking for study tips for upcoming exams.,Safe,None,2026-06-03 11:14:00
+C00133,Feed Post,user_0096,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-03 13:06:00
+C00168,Video Caption,user_0082,Coordinated pile-on comments targeting one individual.,Harassment,Medium,2026-06-03 13:06:00
+C00243,Live Stream Chat,user_0083,Post attacking a religious group with slurs.,Hate,Medium,2026-06-03 14:29:00
+C00079,Live Stream Chat,user_0107,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-03 15:01:00
+C00115,Direct Message,user_0063,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-03 15:22:00
+C00160,Video Caption,user_0096,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-03 15:28:00
+C00198,Comment,user_0043,Happy to announce I passed my certification exam!,Safe,None,2026-06-03 18:42:00
+C00084,Comment,user_0026,"Selling explicit content, DM for access.",Adult,High,2026-06-03 18:44:00
+C00080,Feed Post,user_0084,Looking for study tips for upcoming exams.,Safe,None,2026-06-03 20:02:00
+C00216,Direct Message,user_0039,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-04 01:15:00
+C00004,Feed Post,user_0004,Threatening to attack the neighbor over a parking dispute.,Violence,High,2026-06-04 02:24:00
+C00054,Live Stream Chat,user_0004,Trying out a new coffee shop downtown.,Safe,None,2026-06-04 08:11:00
+C00017,Comment,user_0044,I'm going to hurt him if he shows up here again.,Violence,High,2026-06-04 09:27:00
+C00171,Live Stream Chat,user_0109,"Great match last night, what a game.",Safe,None,2026-06-04 11:54:00
+C00121,Comment,user_0117,"Check out my private photo collection, link in bio (explicit content).",Adult,Medium,2026-06-04 14:07:00
+C00197,Direct Message,user_0043,Looking for study tips for upcoming exams.,Safe,None,2026-06-04 17:43:00
+C00170,Comment,user_0046,"You are worthless and should just quit, loser.",Abuse,Medium,2026-06-04 18:32:00
+C00150,Video Caption,user_0015,Sharing graphic footage from a violent incident.,Violence,High,2026-06-05 01:02:00
+C00130,Video Caption,user_0084,"You are worthless and should just quit, loser.",Abuse,Low,2026-06-05 02:30:00
+C00213,Video Caption,user_0102,Excited to share my new recipe for banana bread.,Safe,None,2026-06-05 04:02:00
+C00202,Video Caption,user_0029,"Great match last night, what a game.",Safe,None,2026-06-05 04:04:00
+C00247,Live Stream Chat,user_0075,"Check out my private photo collection, link in bio (explicit content).",Adult,Medium,2026-06-05 05:42:00
+C00071,Comment,user_0018,Trying out a new coffee shop downtown.,Safe,None,2026-06-05 07:24:00
+C00146,Direct Message,user_0010,Hateful remarks targeting a protected group.,Hate,Medium,2026-06-05 07:55:00
+C00109,Comment,user_0083,Trying out a new coffee shop downtown.,Safe,None,2026-06-05 08:52:00
+C00151,Video Caption,user_0036,Sending repeated unwanted messages to the same user daily.,Harassment,Medium,2026-06-05 12:29:00
+C00244,Feed Post,user_0099,Trying out a new coffee shop downtown.,Safe,None,2026-06-05 13:32:00
+C00152,Feed Post,user_0094,"I'll make him pay for this, watch what happens.",Violence,High,2026-06-05 13:41:00
+C00125,Direct Message,user_0111,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-05 14:34:00
+C00081,Feed Post,user_0031,Following and commenting on every post to intimidate a user.,Harassment,Medium,2026-06-05 15:42:00
+C00102,Feed Post,user_0020,Excited to share my new recipe for banana bread.,Safe,None,2026-06-05 18:19:00
+C00076,Feed Post,user_0118,Sharing graphic footage from a violent incident.,Violence,Medium,2026-06-05 19:34:00
+C00065,Feed Post,user_0032,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-05 20:44:00
+C00036,Feed Post,user_0109,Trying out a new coffee shop downtown.,Safe,None,2026-06-06 02:38:00
+C00030,Comment,user_0055,"Great match last night, what a game.",Safe,None,2026-06-06 08:29:00
+C00022,Live Stream Chat,user_0071,Following and commenting on every post to intimidate a user.,Harassment,Medium,2026-06-06 08:33:00
+C00120,Feed Post,user_0091,Happy to announce I passed my certification exam!,Safe,None,2026-06-06 09:35:00
+C00188,Feed Post,user_0026,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-06 19:09:00
+C00184,Video Caption,user_0042,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-06 19:29:00
+C00034,Live Stream Chat,user_0004,"I'll make him pay for this, watch what happens.",Violence,High,2026-06-07 01:37:00
+C00240,Direct Message,user_0016,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-07 04:15:00
+C00180,Comment,user_0001,Happy to announce I passed my certification exam!,Safe,None,2026-06-07 09:13:00
+C00098,Video Caption,user_0107,Hateful remarks targeting a protected group.,Hate,High,2026-06-07 09:14:00
+C00225,Feed Post,user_0032,Coordinated pile-on comments targeting one individual.,Harassment,High,2026-06-07 09:22:00
+C00153,Comment,user_0004,Insulting another creator's work with personal attacks.,Abuse,Medium,2026-06-07 14:28:00
+C00178,Video Caption,user_0035,"Great match last night, what a game.",Safe,None,2026-06-07 16:07:00
+C00062,Comment,user_0087,"NSFW content warning, nude images attached.",Adult,High,2026-06-07 16:30:00
+C00208,Video Caption,user_0105,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-07 19:08:00
+C00002,Live Stream Chat,user_0072,Trying out a new coffee shop downtown.,Safe,None,2026-06-07 22:41:00
+C00025,Feed Post,user_0076,Trying out a new coffee shop downtown.,Safe,None,2026-06-08 00:04:00
+C00235,Comment,user_0036,"NSFW content warning, nude images attached.",Adult,High,2026-06-08 03:01:00
+C00014,Direct Message,user_0047,Happy to announce I passed my certification exam!,Safe,None,2026-06-08 04:32:00
+C00024,Video Caption,user_0016,Trying out a new coffee shop downtown.,Safe,None,2026-06-08 07:04:00
+C00205,Video Caption,user_0093,I'm going to hurt him if he shows up here again.,Violence,High,2026-06-08 14:39:00
+C00037,Feed Post,user_0036,"Video of a street fight, graphic injuries shown.",Violence,High,2026-06-08 18:38:00
+C00161,Live Stream Chat,user_0065,Excited to share my new recipe for banana bread.,Safe,None,2026-06-08 19:02:00
+C00040,Video Caption,user_0065,"Check out my private photo collection, link in bio (explicit content).",Adult,Medium,2026-06-09 04:59:00
+C00158,Feed Post,user_0070,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-09 05:07:00
+C00045,Direct Message,user_0082,Looking for study tips for upcoming exams.,Safe,None,2026-06-09 05:47:00
+C00069,Video Caption,user_0058,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-09 07:53:00
+C00117,Direct Message,user_0041,Sharing graphic footage from a violent incident.,Violence,Medium,2026-06-09 10:07:00
+C00033,Direct Message,user_0095,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-09 14:18:00
+C00147,Direct Message,user_0002,Threatening messages sent after being asked to stop.,Harassment,Medium,2026-06-09 17:07:00
+C00137,Direct Message,user_0059,"Great match last night, what a game.",Safe,None,2026-06-09 21:00:00
+C00140,Direct Message,user_0090,Looking for study tips for upcoming exams.,Safe,None,2026-06-10 00:53:00
+C00007,Comment,user_0099,"Check out my private photo collection, link in bio (explicit content).",Adult,Medium,2026-06-10 02:54:00
+C00061,Live Stream Chat,user_0039,Trying out a new coffee shop downtown.,Safe,None,2026-06-10 06:27:00
+C00094,Comment,user_0012,Sharing graphic footage from a violent incident.,Violence,High,2026-06-10 07:25:00
+C00096,Feed Post,user_0035,Threatening messages sent after being asked to stop.,Harassment,High,2026-06-10 08:14:00
+C00023,Video Caption,user_0092,Beautiful sunset at the beach today.,Safe,None,2026-06-10 12:42:00
+C00006,Video Caption,user_0071,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-10 20:39:00
+C00159,Video Caption,user_0076,Looking for study tips for upcoming exams.,Safe,None,2026-06-11 00:11:00
+C00134,Video Caption,user_0006,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-11 01:18:00
+C00039,Direct Message,user_0059,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-11 02:00:00
+C00190,Feed Post,user_0081,"I'll make him pay for this, watch what happens.",Violence,High,2026-06-11 04:28:00
+C00157,Live Stream Chat,user_0030,Comment calling another user stupid and ugly repeatedly.,Abuse,Low,2026-06-11 04:50:00
+C00186,Live Stream Chat,user_0029,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-11 05:04:00
+C00253,Feed Post,user_0014,Following and commenting on every post to intimidate a user.,Harassment,High,2026-06-11 07:29:00
+C00078,Direct Message,user_0059,Looking for study tips for upcoming exams.,Safe,None,2026-06-11 10:48:00
+C00011,Feed Post,user_0104,I'm going to hurt him if he shows up here again.,Violence,Medium,2026-06-11 12:17:00
+C00222,Direct Message,user_0036,Hateful remarks targeting a protected group.,Hate,Medium,2026-06-11 20:11:00
+C00167,Video Caption,user_0055,Excited to share my new recipe for banana bread.,Safe,None,2026-06-11 21:16:00
+C00229,Video Caption,user_0011,Looking for study tips for upcoming exams.,Safe,None,2026-06-11 21:18:00
+C00058,Feed Post,user_0080,Excited to share my new recipe for banana bread.,Safe,None,2026-06-11 21:54:00
+C00131,Live Stream Chat,user_0110,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-11 21:54:00
+C00211,Feed Post,user_0114,Beautiful sunset at the beach today.,Safe,None,2026-06-12 00:26:00
+C00257,Video Caption,user_0075,Beautiful sunset at the beach today.,Safe,None,2026-06-12 01:03:00
+C00154,Video Caption,user_0083,"You are worthless and should just quit, loser.",Abuse,Medium,2026-06-12 01:25:00
+C00047,Video Caption,user_0004,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-12 01:57:00
+C00008,Video Caption,user_0107,Insulting another creator's work with personal attacks.,Abuse,Medium,2026-06-12 05:23:00
+C00082,Live Stream Chat,user_0099,Adult content preview - subscribe for more explicit pics.,Adult,High,2026-06-12 05:38:00
+C00218,Direct Message,user_0079,Adult content preview - subscribe for more explicit pics.,Adult,High,2026-06-12 07:36:00
+C00220,Feed Post,user_0095,"Selling explicit content, DM for access.",Adult,High,2026-06-12 08:47:00
+C00192,Feed Post,user_0008,"Great match last night, what a game.",Safe,None,2026-06-12 09:04:00
+C00201,Comment,user_0003,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-12 09:11:00
+C00234,Feed Post,user_0048,Sending repeated unwanted messages to the same user daily.,Harassment,Medium,2026-06-12 14:48:00
+C00169,Direct Message,user_0053,Post attacking a religious group with slurs.,Hate,High,2026-06-12 21:48:00
+C00055,Video Caption,user_0095,Threatening messages sent after being asked to stop.,Harassment,Medium,2026-06-12 23:50:00
+C00187,Comment,user_0045,"I'll make him pay for this, watch what happens.",Violence,Medium,2026-06-12 23:52:00
+C00111,Live Stream Chat,user_0090,"Great match last night, what a game.",Safe,None,2026-06-13 08:32:00
+C00175,Video Caption,user_0028,Post attacking a religious group with slurs.,Hate,Medium,2026-06-13 13:29:00
+C00059,Live Stream Chat,user_0042,Threatening to attack the neighbor over a parking dispute.,Violence,High,2026-06-13 22:18:00
+C00182,Direct Message,user_0010,Beautiful sunset at the beach today.,Safe,None,2026-06-13 23:02:00
+C00001,Feed Post,user_0076,Excited to share my new recipe for banana bread.,Safe,None,2026-06-14 01:01:00
+C00144,Comment,user_0096,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-14 05:12:00
+C00196,Live Stream Chat,user_0050,"NSFW content warning, nude images attached.",Adult,High,2026-06-14 10:43:00
+C00166,Direct Message,user_0030,"Video of a street fight, graphic injuries shown.",Violence,High,2026-06-14 10:52:00
+C00226,Direct Message,user_0004,Degrading reply mocking someone's appearance.,Abuse,Medium,2026-06-14 12:47:00
+C00028,Feed Post,user_0046,Excited to share my new recipe for banana bread.,Safe,None,2026-06-14 13:29:00
+C00106,Live Stream Chat,user_0001,Excited to share my new recipe for banana bread.,Safe,None,2026-06-14 14:44:00
+C00251,Comment,user_0057,"Just finished my morning run, feeling great!",Safe,None,2026-06-14 15:29:00
+C00074,Live Stream Chat,user_0107,Threatening messages sent after being asked to stop.,Harassment,High,2026-06-14 17:47:00
+C00172,Live Stream Chat,user_0104,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-14 17:49:00
+C00183,Direct Message,user_0074,Excited to share my new recipe for banana bread.,Safe,None,2026-06-14 18:25:00
+C00135,Comment,user_0068,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-14 18:43:00
+C00228,Comment,user_0011,Excited to share my new recipe for banana bread.,Safe,None,2026-06-14 19:52:00
+C00116,Video Caption,user_0043,Excited to share my new recipe for banana bread.,Safe,None,2026-06-14 22:31:00
+C00112,Live Stream Chat,user_0114,Excited to share my new recipe for banana bread.,Safe,None,2026-06-14 23:20:00
+C00194,Video Caption,user_0008,Threatening to attack the neighbor over a parking dispute.,Violence,High,2026-06-15 03:51:00
+C00230,Feed Post,user_0089,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-15 11:28:00
+C00072,Comment,user_0070,I'm going to hurt him if he shows up here again.,Violence,High,2026-06-15 13:03:00
+C00195,Live Stream Chat,user_0032,Sending repeated unwanted messages to the same user daily.,Harassment,Medium,2026-06-15 14:33:00
+C00210,Direct Message,user_0035,Degrading reply mocking someone's appearance.,Abuse,Low,2026-06-15 16:09:00
+C00090,Direct Message,user_0097,"Great match last night, what a game.",Safe,None,2026-06-15 18:39:00
+C00214,Feed Post,user_0061,Insulting another creator's work with personal attacks.,Abuse,Low,2026-06-15 19:00:00
+C00256,Direct Message,user_0040,Post mocking a disability with offensive language.,Hate,High,2026-06-16 00:05:00
+C00075,Video Caption,user_0095,Comment demeaning people based on their nationality.,Hate,High,2026-06-16 00:24:00
+C00091,Video Caption,user_0024,"Great match last night, what a game.",Safe,None,2026-06-16 06:22:00
+C00032,Direct Message,user_0095,"You are worthless and should just quit, loser.",Abuse,Low,2026-06-16 06:55:00
+C00114,Direct Message,user_0023,Threatening messages sent after being asked to stop.,Harassment,Medium,2026-06-16 16:41:00
+C00026,Direct Message,user_0010,"Just finished my morning run, feeling great!",Safe,None,2026-06-17 07:17:00
+C00016,Feed Post,user_0060,"Selling explicit content, DM for access.",Adult,High,2026-06-17 08:35:00
+C00124,Feed Post,user_0101,Degrading reply mocking someone's appearance.,Abuse,Medium,2026-06-17 08:52:00
+C00118,Direct Message,user_0025,"You are worthless and should just quit, loser.",Abuse,Medium,2026-06-17 11:39:00
+C00066,Live Stream Chat,user_0032,"You are worthless and should just quit, loser.",Abuse,Medium,2026-06-17 14:03:00
+C00260,Live Stream Chat,user_0050,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-17 14:48:00
+C00219,Live Stream Chat,user_0009,Excited to share my new recipe for banana bread.,Safe,None,2026-06-17 17:32:00
+C00132,Feed Post,user_0112,Looking for study tips for upcoming exams.,Safe,None,2026-06-18 01:39:00
+C00031,Live Stream Chat,user_0110,"You are worthless and should just quit, loser.",Abuse,Medium,2026-06-18 03:03:00
+C00246,Video Caption,user_0082,Threatening messages sent after being asked to stop.,Harassment,Medium,2026-06-18 08:08:00
+C00239,Video Caption,user_0071,Hateful remarks targeting a protected group.,Hate,High,2026-06-18 09:57:00
+C00095,Direct Message,user_0061,Happy to announce I passed my certification exam!,Safe,None,2026-06-18 16:22:00
+C00019,Feed Post,user_0021,Comment calling another user stupid and ugly repeatedly.,Abuse,Low,2026-06-18 16:58:00
+C00013,Live Stream Chat,user_0096,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-18 17:16:00
+C00083,Video Caption,user_0014,Sending repeated unwanted messages to the same user daily.,Harassment,Medium,2026-06-19 00:59:00
+C00085,Live Stream Chat,user_0102,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-19 01:22:00
+C00100,Direct Message,user_0082,"Video of a street fight, graphic injuries shown.",Violence,High,2026-06-19 09:30:00
+C00138,Direct Message,user_0045,Comment calling another user stupid and ugly repeatedly.,Abuse,Low,2026-06-19 09:40:00
+C00143,Comment,user_0005,"Check out my private photo collection, link in bio (explicit content).",Adult,High,2026-06-19 11:46:00
+C00073,Feed Post,user_0098,Insulting another creator's work with personal attacks.,Abuse,Low,2026-06-19 12:30:00
+C00185,Feed Post,user_0056,Excited to share my new recipe for banana bread.,Safe,None,2026-06-19 12:33:00
+C00104,Live Stream Chat,user_0111,"Great match last night, what a game.",Safe,None,2026-06-19 13:19:00
+C00035,Live Stream Chat,user_0007,Looking for study tips for upcoming exams.,Safe,None,2026-06-19 15:32:00
+C00189,Live Stream Chat,user_0097,"Great match last night, what a game.",Safe,None,2026-06-19 18:28:00
+C00176,Feed Post,user_0100,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-19 19:05:00
+C00255,Comment,user_0120,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-19 23:20:00
+C00064,Direct Message,user_0061,"Just finished my morning run, feeling great!",Safe,None,2026-06-20 02:29:00
+C00149,Feed Post,user_0118,Happy to announce I passed my certification exam!,Safe,None,2026-06-20 07:41:00
+C00103,Live Stream Chat,user_0102,Sending repeated unwanted messages to the same user daily.,Harassment,High,2026-06-20 07:49:00
+C00142,Comment,user_0015,Comment demeaning people based on their nationality.,Hate,High,2026-06-20 08:43:00
+C00164,Direct Message,user_0049,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-20 16:18:00
+C00217,Live Stream Chat,user_0095,"I'll make him pay for this, watch what happens.",Violence,High,2026-06-20 17:01:00
+C00249,Direct Message,user_0054,Threatening messages sent after being asked to stop.,Harassment,Medium,2026-06-20 20:01:00
+C00141,Video Caption,user_0117,Happy to announce I passed my certification exam!,Safe,None,2026-06-20 23:31:00
+C00009,Comment,user_0078,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-21 05:34:00
+C00015,Direct Message,user_0020,"Just finished my morning run, feeling great!",Safe,None,2026-06-21 05:50:00
+C00086,Direct Message,user_0065,Looking for study tips for upcoming exams.,Safe,None,2026-06-21 10:00:00
+C00148,Comment,user_0106,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-21 11:06:00
+C00233,Direct Message,user_0100,Excited to share my new recipe for banana bread.,Safe,None,2026-06-21 11:23:00
+C00044,Video Caption,user_0012,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-21 13:53:00
+C00012,Direct Message,user_0028,Happy to announce I passed my certification exam!,Safe,None,2026-06-21 15:25:00
+C00010,Comment,user_0119,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-21 22:35:00
+C00105,Comment,user_0034,"Check out my private photo collection, link in bio (explicit content).",Adult,Medium,2026-06-22 02:10:00
+C00155,Live Stream Chat,user_0012,Excited to share my new recipe for banana bread.,Safe,None,2026-06-22 06:41:00
+C00136,Live Stream Chat,user_0080,Excited to share my new recipe for banana bread.,Safe,None,2026-06-22 07:31:00
+C00179,Comment,user_0068,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-22 09:02:00
+C00063,Comment,user_0015,Threatening to attack the neighbor over a parking dispute.,Violence,High,2026-06-22 09:14:00
+C00174,Comment,user_0073,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-22 12:04:00
+C00038,Comment,user_0027,"Selling explicit content, DM for access.",Adult,High,2026-06-22 22:20:00
+C00050,Comment,user_0103,Looking for study tips for upcoming exams.,Safe,None,2026-06-22 23:51:00
+C00165,Live Stream Chat,user_0102,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-23 03:54:00
+C00097,Comment,user_0098,Threatening to attack the neighbor over a parking dispute.,Violence,Medium,2026-06-23 05:12:00
+C00070,Video Caption,user_0010,Post mocking a disability with offensive language.,Hate,Medium,2026-06-23 09:15:00
+C00107,Direct Message,user_0037,"Just finished my morning run, feeling great!",Safe,None,2026-06-23 09:44:00
+C00173,Video Caption,user_0004,"Check out my private photo collection, link in bio (explicit content).",Adult,High,2026-06-23 09:58:00
+C00043,Video Caption,user_0027,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-23 10:13:00
+C00252,Video Caption,user_0111,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-23 10:46:00
+C00223,Video Caption,user_0009,Coordinated pile-on comments targeting one individual.,Harassment,Medium,2026-06-23 14:02:00
+C00227,Live Stream Chat,user_0064,Insulting another creator's work with personal attacks.,Abuse,Medium,2026-06-23 15:23:00
+C00204,Comment,user_0107,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-23 19:51:00
+C00193,Live Stream Chat,user_0102,"Selling explicit content, DM for access.",Adult,High,2026-06-24 01:28:00
+C00060,Live Stream Chat,user_0087,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-24 05:39:00
+C00181,Comment,user_0095,Hateful remarks targeting a protected group.,Hate,High,2026-06-24 13:11:00
+C00242,Direct Message,user_0092,"You are worthless and should just quit, loser.",Abuse,Medium,2026-06-24 15:33:00
+C00021,Feed Post,user_0011,Happy to announce I passed my certification exam!,Safe,None,2026-06-24 15:52:00
+C00110,Video Caption,user_0077,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-24 18:58:00
+C00215,Direct Message,user_0071,Beautiful sunset at the beach today.,Safe,None,2026-06-24 19:33:00
+C00221,Feed Post,user_0031,Excited to share my new recipe for banana bread.,Safe,None,2026-06-24 21:40:00
+C00200,Live Stream Chat,user_0107,Threatening to attack the neighbor over a parking dispute.,Violence,Medium,2026-06-24 21:58:00
+C00093,Direct Message,user_0072,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-25 07:44:00
+C00053,Live Stream Chat,user_0009,Sharing graphic footage from a violent incident.,Violence,High,2026-06-25 08:22:00
+C00236,Direct Message,user_0034,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-25 08:45:00
+C00207,Direct Message,user_0060,Happy to announce I passed my certification exam!,Safe,None,2026-06-25 09:49:00
+C00048,Direct Message,user_0046,Beautiful sunset at the beach today.,Safe,None,2026-06-25 17:56:00
+C00203,Live Stream Chat,user_0113,"You are worthless and should just quit, loser.",Abuse,Low,2026-06-25 19:08:00
+C00029,Comment,user_0044,I'm going to hurt him if he shows up here again.,Violence,Medium,2026-06-26 03:15:00
+C00049,Direct Message,user_0103,Following and commenting on every post to intimidate a user.,Harassment,Medium,2026-06-26 05:56:00
+C00067,Live Stream Chat,user_0018,Excited to share my new recipe for banana bread.,Safe,None,2026-06-26 14:42:00
+C00027,Direct Message,user_0032,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-26 15:51:00
+C00206,Comment,user_0040,Post mocking a disability with offensive language.,Hate,Medium,2026-06-26 15:57:00
+C00241,Live Stream Chat,user_0060,Trying out a new coffee shop downtown.,Safe,None,2026-06-26 17:08:00
+C00088,Direct Message,user_0079,Trying out a new coffee shop downtown.,Safe,None,2026-06-26 17:49:00
+C00156,Feed Post,user_0015,Sending repeated unwanted messages to the same user daily.,Harassment,High,2026-06-26 18:13:00
+C00108,Comment,user_0101,Beautiful sunset at the beach today.,Safe,None,2026-06-26 20:37:00
+C00250,Video Caption,user_0104,Degrading reply mocking someone's appearance.,Abuse,Medium,2026-06-26 21:25:00
+C00122,Comment,user_0054,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-27 15:30:00
+C00041,Video Caption,user_0057,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-27 17:45:00
+C00113,Feed Post,user_0087,Excited to share my new recipe for banana bread.,Safe,None,2026-06-27 18:37:00
+C00128,Direct Message,user_0102,Sharing graphic footage from a violent incident.,Violence,High,2026-06-27 20:09:00
+C00003,Comment,user_0104,"Great match last night, what a game.",Safe,None,2026-06-28 00:48:00
+C00052,Feed Post,user_0102,Post mocking a disability with offensive language.,Hate,High,2026-06-28 07:14:00
+C00089,Feed Post,user_0042,Happy to announce I passed my certification exam!,Safe,None,2026-06-28 07:53:00
+C00162,Feed Post,user_0062,"Just finished my morning run, feeling great!",Safe,None,2026-06-28 12:27:00
+C00129,Live Stream Chat,user_0112,Following and commenting on every post to intimidate a user.,Harassment,High,2026-06-28 14:06:00
+C00077,Feed Post,user_0018,"You are worthless and should just quit, loser.",Abuse,Low,2026-06-28 14:11:00
+C00139,Comment,user_0095,Sharing graphic footage from a violent incident.,Violence,High,2026-06-28 15:06:00
+C00101,Feed Post,user_0033,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-28 15:07:00
+C00232,Direct Message,user_0019,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-28 19:43:00
+C00042,Feed Post,user_0014,"Check out my private photo collection, link in bio (explicit content).",Adult,High,2026-06-29 04:16:00
+C00046,Feed Post,user_0032,"Selling explicit content, DM for access.",Adult,Medium,2026-06-29 04:34:00
+C00020,Feed Post,user_0004,"Selling explicit content, DM for access.",Adult,Medium,2026-06-29 09:15:00
+C00087,Comment,user_0082,"You are worthless and should just quit, loser.",Abuse,Medium,2026-06-29 14:45:00
+C00068,Live Stream Chat,user_0093,Threatening messages sent after being asked to stop.,Harassment,High,2026-06-29 16:27:00
+C00056,Video Caption,user_0050,Trying out a new coffee shop downtown.,Safe,None,2026-06-29 18:12:00
+C00238,Feed Post,user_0023,Excited to share my new recipe for banana bread.,Safe,None,2026-06-29 22:28:00
+C00209,Live Stream Chat,user_0071,"Great match last night, what a game.",Safe,None,2026-06-30 03:45:00
+C00018,Video Caption,user_0065,"My team just shipped a new feature, so proud of everyone.",Safe,None,2026-06-30 03:55:00
+C00119,Direct Message,user_0017,"Check out my private photo collection, link in bio (explicit content).",Adult,Medium,2026-06-30 09:28:00
+C00224,Direct Message,user_0041,Beautiful sunset at the beach today.,Safe,None,2026-06-30 09:32:00
+C00126,Comment,user_0059,Trying out a new coffee shop downtown.,Safe,None,2026-06-30 10:55:00
+C00237,Feed Post,user_0089,Happy to announce I passed my certification exam!,Safe,None,2026-06-30 15:12:00
+C00145,Video Caption,user_0033,Hateful remarks targeting a protected group.,Hate,High,2026-06-30 15:51:00
+C00057,Comment,user_0067,"Adopted a puppy this weekend, meet Max!",Safe,None,2026-06-30 17:43:00
+C00123,Comment,user_0025,Can anyone recommend a good book for the weekend?,Safe,None,2026-06-30 19:32:00
+C00245,Video Caption,user_0004,Comment calling another user stupid and ugly repeatedly.,Abuse,Medium,2026-06-30 22:14:00
